@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Admin Dashboard | Stackly Leadership Academy</title>
+<meta name="description" content="Manage learners, programs and reporting across Stackly Leadership Academy.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+<div class="nav-scrim"></div>
+<div class="dash-shell">
+
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+      </span>
+    </a>
+    <button class="dash-sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="dash-nav">
+      <span class="section-label">Menu</span>
+      <a href="dashboard-admin.html" data-section="overview" class="active"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+      <a href="admin-learners.html" data-section="learners"><i class="fa-solid fa-users"></i> Learners</a>
+      <a href="admin-programs.html" data-section="programs"><i class="fa-solid fa-book-open"></i> Programs</a>
+      <a href="admin-reports.html" data-section="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+      <span class="section-label">Account</span>
+      <a href="admin-settings.html" data-section="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="dash-user-chip">
+        <span class="dash-avatar">R</span>
+        <div><div class="name">Rahul Varma</div><div class="role">Admin &middot; Faculty Head</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <div class="flex items-center gap-16">
+        <button class="dash-hamburger hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <h1>Overview</h1>
+      </div>
+    </div>
+
+    <div class="dash-content">
+
+      <div class="dash-welcome">
+        <p class="eyebrow" style="margin-bottom:6px;">Admin Overview</p>
+        <h2 style="margin:0;">Welcome back, Rahul — here's what's happening.</h2>
+      </div>
+
+      <!-- Panel 1: KPIs -->
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-users"></i></div><span class="trend">+8%</span></div><div class="value" data-count="1284">0</div><div class="label">Active Learners</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-book"></i></div><span class="trend">Live</span></div><div class="value" data-count="14">0</div><div class="label">Running Cohorts</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-star"></i></div><span class="trend">Stable</span></div><div class="value" data-count="4.8" data-suffix="/5">0</div><div class="label">Avg. Satisfaction</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-sack-dollar"></i></div><span class="trend">+15%</span></div><div class="value" data-count="92" data-suffix="%">0</div><div class="label">Renewal Rate</div></div>
+      </div>
+
+      <!-- Panel 2: Cohort health -->
+      <div class="panel">
+        <div class="panel-head"><h3>Cohort Health</h3><span class="status-tag ok"><i class="fa-solid fa-circle-check"></i> Healthy</span></div>
+        <div class="progress-bar" style="margin-bottom:10px;"><span style="width:82%;"></span></div>
+        <p style="margin:0;font-size:13.5px;">82% of active learners are on-pace with their program milestones.</p>
+      </div>
+
+      <!-- Panel 3: Quick stats -->
+      <div class="panel">
+        <div class="panel-head"><h3>Quick Stats</h3><a href="404.html" style="font-size:13px;color:var(--green-dark);">Full reports</a></div>
+        <div class="grid-3">
+          <div class="spotlight-card text-center" style="padding:22px;"><div class="value" style="font-family:var(--font-display);font-size:24px;">312</div><p style="font-size:12.5px;margin:4px 0 0;">New Enrollments</p></div>
+          <div class="spotlight-card text-center" style="padding:22px;"><div class="value" style="font-family:var(--font-display);font-size:24px;">28</div><p style="font-size:12.5px;margin:4px 0 0;">Corporate Partners</p></div>
+          <div class="spotlight-card text-center" style="padding:22px;"><div class="value" style="font-family:var(--font-display);font-size:24px;">4.8/5</div><p style="font-size:12.5px;margin:4px 0 0;">Coach Rating</p></div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Recent activity -->
+      <div class="panel">
+        <div class="panel-head"><h3>Recent Activity</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-user-plus" style="color:var(--teal);margin-right:10px;"></i>12 new learners joined Executive Track</span><span>Today</span></li>
+          <li><span><i class="fa-solid fa-chalkboard-user" style="color:var(--gold);margin-right:10px;"></i>New coach onboarded &mdash; Meera Iyer</span><span>Yesterday</span></li>
+          <li><span><i class="fa-solid fa-circle-exclamation" style="color:var(--danger);margin-right:10px;"></i>3 learners flagged at-risk</span><span>2 days ago</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

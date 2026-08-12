@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Settings | Admin Dashboard | Stackly Leadership Academy</title>
+<meta name="description" content="Manage learners, programs and reporting across Stackly Leadership Academy.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+<div class="nav-scrim"></div>
+<div class="dash-shell">
+
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+      </span>
+    </a>
+    <button class="dash-sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="dash-nav">
+      <span class="section-label">Menu</span>
+      <a href="dashboard-admin.html" data-section="overview"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+      <a href="admin-learners.html" data-section="learners"><i class="fa-solid fa-users"></i> Learners</a>
+      <a href="admin-programs.html" data-section="programs"><i class="fa-solid fa-book-open"></i> Programs</a>
+      <a href="admin-reports.html" data-section="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+      <span class="section-label">Account</span>
+      <a href="admin-settings.html" data-section="settings" class="active"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="dash-user-chip">
+        <span class="dash-avatar">R</span>
+        <div><div class="name">Rahul Varma</div><div class="role">Admin &middot; Faculty Head</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <div class="flex items-center gap-16">
+        <button class="dash-hamburger hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <h1>Settings</h1>
+      </div>
+    </div>
+
+    <div class="dash-content">
+
+      <div class="dash-welcome">
+        <p class="eyebrow" style="margin-bottom:6px;">Settings</p>
+        <h2 style="margin:0;">Manage your admin profile and account.</h2>
+      </div>
+
+      <!-- Panel 1: Profile -->
+      <div class="panel">
+        <div class="panel-head"><h3>Profile</h3></div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="ad-name">Full Name</label>
+            <input type="text" id="ad-name" class="input" value="Rahul Varma" placeholder="Your full name">
+          </div>
+          <div class="field">
+            <label for="ad-email">Email</label>
+            <input type="email" id="ad-email" class="input" value="rahul.varma@gmail.com" placeholder="you@gmail.com">
+          </div>
+        </div>
+        <div class="flex items-center gap-16" style="margin-top:16px;">
+          <a href="404.html" class="btn btn-green">Save Changes</a>
+        </div>
+      </div>
+
+      <!-- Panel 2: Password -->
+      <div class="panel">
+        <div class="panel-head"><h3>Change Password</h3></div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="ad-pass">New Password</label>
+            <div class="input-wrap">
+              <input type="password" id="ad-pass" class="input" placeholder="8+ characters with symbols">
+              <button type="button" class="toggle-eye" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-16" style="margin-top:16px;">
+          <a href="404.html" class="btn btn-green">Update Password</a>
+        </div>
+      </div>
+
+      <!-- Panel 3: Organization -->
+      <div class="panel">
+        <div class="panel-head"><h3>Organization</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-building" style="color:var(--teal);margin-right:10px;"></i>Organization</span><span>Stackly Leadership Academy</span></li>
+          <li><span><i class="fa-solid fa-user-tie" style="color:var(--gold);margin-right:10px;"></i>Role</span><span>Admin &middot; Faculty Head</span></li>
+          <li><span><i class="fa-solid fa-users" style="color:var(--green);margin-right:10px;"></i>Team members</span><span data-count="12">0</span></li>
+        </ul>
+      </div>
+
+      <!-- Panel 4: Billing & plan -->
+      <div class="panel">
+        <div class="panel-head"><h3>Billing &amp; Plan</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-credit-card" style="color:var(--teal);margin-right:10px;"></i>Current plan</span><span class="status-tag ok">Enterprise</span></li>
+          <li><span><i class="fa-regular fa-calendar" style="color:var(--gold);margin-right:10px;"></i>Renews</span><span>Oct 01, 2026</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

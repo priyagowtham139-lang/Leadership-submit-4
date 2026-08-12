@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Learners | Admin Dashboard | Stackly Leadership Academy</title>
+<meta name="description" content="Manage learners, programs and reporting across Stackly Leadership Academy.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+<div class="nav-scrim"></div>
+<div class="dash-shell">
+
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+      </span>
+    </a>
+    <button class="dash-sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="dash-nav">
+      <span class="section-label">Menu</span>
+      <a href="dashboard-admin.html" data-section="overview"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+      <a href="admin-learners.html" data-section="learners" class="active"><i class="fa-solid fa-users"></i> Learners</a>
+      <a href="admin-programs.html" data-section="programs"><i class="fa-solid fa-book-open"></i> Programs</a>
+      <a href="admin-reports.html" data-section="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+      <span class="section-label">Account</span>
+      <a href="admin-settings.html" data-section="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="dash-user-chip">
+        <span class="dash-avatar">R</span>
+        <div><div class="name">Rahul Varma</div><div class="role">Admin &middot; Faculty Head</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <div class="flex items-center gap-16">
+        <button class="dash-hamburger hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <h1>Learners</h1>
+      </div>
+    </div>
+
+    <div class="dash-content">
+
+      <div class="dash-welcome">
+        <p class="eyebrow" style="margin-bottom:6px;">Learner Management</p>
+        <h2 style="margin:0;">Track your cohort and learner health.</h2>
+      </div>
+
+      <!-- Panel 1: Learner KPIs -->
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-users"></i></div><span class="trend">+8%</span></div><div class="value" data-count="1284">0</div><div class="label">Active Learners</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-user-plus"></i></div><span class="trend">This month</span></div><div class="value" data-count="312">0</div><div class="label">New Enrollments</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-user-check"></i></div><span class="trend">+12%</span></div><div class="value" data-count="94" data-suffix="%">0</div><div class="label">Retention Rate</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-triangle-exclamation"></i></div><span class="trend">Needs attention</span></div><div class="value" data-count="23">0</div><div class="label">At-Risk Learners</div></div>
+      </div>
+
+      <!-- Panel 2: Learner table -->
+      <div class="panel">
+        <div class="panel-head"><h3>Recent Learners</h3><a href="404.html" style="font-size:13px;color:var(--green-dark);">View all</a></div>
+        <div class="table-wrap">
+          <table class="dash-table">
+            <thead><tr><th>Name</th><th>Program</th><th>Enrolled</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Ananya Rao</td><td>Executive Track</td><td>Jul 26</td><td><span class="status-tag ok">Active</span></td></tr>
+              <tr><td>Dev Shah</td><td>Emerging Leaders</td><td>Aug 03</td><td><span class="status-tag ok">Active</span></td></tr>
+              <tr><td>Meera Nair</td><td>Women in Leadership</td><td>Aug 14</td><td><span class="status-tag warn">At-risk</span></td></tr>
+              <tr><td>Arjun Mehta</td><td>Executive Track</td><td>Aug 21</td><td><span class="status-tag ok">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Panel 3: At-risk list -->
+      <div class="panel">
+        <div class="panel-head"><h3>At-Risk Learners</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-user-slash" style="color:var(--danger);margin-right:10px;"></i>Meera Nair &mdash; 12 days inactive</span><span><a href="404.html" style="color:var(--green-dark);font-size:13px;">Reach out</a></span></li>
+          <li><span><i class="fa-solid fa-user-slash" style="color:var(--danger);margin-right:10px;"></i>Kabir Singh &mdash; 8 days inactive</span><span><a href="404.html" style="color:var(--green-dark);font-size:13px;">Reach out</a></span></li>
+          <li><span><i class="fa-solid fa-user-slash" style="color:var(--danger);margin-right:10px;"></i>Rhea Kapoor &mdash; 5 days inactive</span><span><a href="404.html" style="color:var(--green-dark);font-size:13px;">Reach out</a></span></li>
+        </ul>
+      </div>
+
+      <!-- Panel 4: Enrollments by program -->
+      <div class="panel">
+        <div class="panel-head"><h3>Enrollments by Program</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-chess-king" style="color:var(--gold);margin-right:10px;"></i>Executive Track</span><span data-count="412">0</span></li>
+          <li><span><i class="fa-solid fa-seedling" style="color:var(--teal);margin-right:10px;"></i>Emerging Leaders</span><span data-count="305">0</span></li>
+          <li><span><i class="fa-solid fa-people-arrows" style="color:var(--green);margin-right:10px;"></i>Women in Leadership</span><span data-count="240">0</span></li>
+          <li><span><i class="fa-solid fa-users-gear" style="color:var(--danger);margin-right:10px;"></i>Custom Corporate Cohorts</span><span data-count="327">0</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

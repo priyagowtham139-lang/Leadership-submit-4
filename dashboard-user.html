@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Learner Dashboard | Stackly Leadership Academy</title>
+<meta name="description" content="Track your leadership program progress, schedule and achievements.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+<div class="nav-scrim"></div>
+<div class="dash-shell">
+
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+      </span>
+    </a>
+    <button class="dash-sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="dash-nav">
+      <span class="section-label">Menu</span>
+      <a href="dashboard-user.html" data-section="overview" class="active"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+      <a href="user-programs.html" data-section="programs"><i class="fa-solid fa-book-open"></i> My Programs</a>
+      <a href="user-schedule.html" data-section="schedule"><i class="fa-regular fa-calendar"></i> Schedule</a>
+      <a href="user-achievements.html" data-section="achievements"><i class="fa-solid fa-award"></i> Achievements</a>
+      <span class="section-label">Account</span>
+      <a href="user-settings.html" data-section="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="dash-user-chip">
+        <span class="dash-avatar">A</span>
+        <div><div class="name">Ananya Rao</div><div class="role">Learner &middot; Executive Track</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <div class="flex items-center gap-16">
+        <button class="dash-hamburger hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <h1>Overview</h1>
+      </div>
+    </div>
+
+    <div class="dash-content">
+
+      <div class="dash-welcome">
+        <p class="eyebrow" style="margin-bottom:6px;">Welcome back</p>
+        <h2 style="margin:0;">Hi, Ananya — let's keep building momentum.</h2>
+      </div>
+
+      <!-- Panel 1: KPIs -->
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-fire"></i></div><span class="trend">+12%</span></div><div class="value" data-count="68" data-suffix="%">0</div><div class="label">Program Progress</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-clock"></i></div><span class="trend">On track</span></div><div class="value" data-count="24">0</div><div class="label">Coaching Hours Logged</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-people-group"></i></div><span class="trend">Active</span></div><div class="value" data-count="6">0</div><div class="label">Cohort Peers</div></div>
+        <div class="kpi-card"><div class="top-row"><div class="icon-badge"><i class="fa-solid fa-award"></i></div><span class="trend">New</span></div><div class="value" data-count="3">0</div><div class="label">Badges Earned</div></div>
+      </div>
+
+      <!-- Panel 2: Current program -->
+      <div class="panel">
+        <div class="panel-head"><h3>Executive Track &mdash; Week 7 of 12</h3><span class="status-tag ok"><i class="fa-solid fa-circle-check"></i> On Track</span></div>
+        <div class="progress-bar" style="margin-bottom:10px;"><span style="width:58%;"></span></div>
+        <p style="margin:0;font-size:13.5px;">Next milestone: <strong style="color:var(--off-white);">Applied Simulation &mdash; Sep 18</strong></p>
+      </div>
+
+      <!-- Panel 3: Upcoming milestones -->
+      <div class="panel">
+        <div class="panel-head"><h3>Upcoming Milestones</h3><a href="404.html" style="font-size:13px;color:var(--green-dark);">View schedule</a></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-regular fa-calendar" style="color:var(--teal);margin-right:10px;"></i>1:1 Coaching &mdash; with Rahul Varma</span><span>Sep 14, 4:00 PM</span></li>
+          <li><span><i class="fa-regular fa-calendar" style="color:var(--teal);margin-right:10px;"></i>Cohort Coaching Pod</span><span>Sep 16, 6:00 PM</span></li>
+          <li><span><i class="fa-regular fa-calendar" style="color:var(--teal);margin-right:10px;"></i>Applied Simulation Day</span><span>Sep 18, 10:00 AM</span></li>
+        </ul>
+      </div>
+
+      <!-- Panel 4: Recent activity -->
+      <div class="panel">
+        <div class="panel-head"><h3>Recent Activity</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-circle-check" style="color:var(--green);margin-right:10px;"></i>Module 7 &mdash; Conflict Navigation completed</span><span>2 days ago</span></li>
+          <li><span><i class="fa-solid fa-comments" style="color:var(--teal);margin-right:10px;"></i>Peer feedback received on applied simulation</span><span>4 days ago</span></li>
+          <li><span><i class="fa-solid fa-medal" style="color:var(--gold);margin-right:10px;"></i>Badge earned &mdash; Peer Feedback Star</span><span>1 week ago</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Settings | Learner Dashboard | Stackly Leadership Academy</title>
+<meta name="description" content="Track your leadership program progress, schedule and achievements.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+<div class="nav-scrim"></div>
+<div class="dash-shell">
+
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+      </span>
+    </a>
+    <button class="dash-sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="dash-nav">
+      <span class="section-label">Menu</span>
+      <a href="dashboard-user.html" data-section="overview"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+      <a href="user-programs.html" data-section="programs"><i class="fa-solid fa-book-open"></i> My Programs</a>
+      <a href="user-schedule.html" data-section="schedule"><i class="fa-regular fa-calendar"></i> Schedule</a>
+      <a href="user-achievements.html" data-section="achievements"><i class="fa-solid fa-award"></i> Achievements</a>
+      <span class="section-label">Account</span>
+      <a href="user-settings.html" data-section="settings" class="active"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="dash-user-chip">
+        <span class="dash-avatar">A</span>
+        <div><div class="name">Ananya Rao</div><div class="role">Learner &middot; Executive Track</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <div class="flex items-center gap-16">
+        <button class="dash-hamburger hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <h1>Settings</h1>
+      </div>
+    </div>
+
+    <div class="dash-content">
+
+      <div class="dash-welcome">
+        <p class="eyebrow" style="margin-bottom:6px;">Settings</p>
+        <h2 style="margin:0;">Manage your profile and preferences.</h2>
+      </div>
+
+      <!-- Panel 1: Profile -->
+      <div class="panel">
+        <div class="panel-head"><h3>Profile</h3></div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="su-name">Full Name</label>
+            <input type="text" id="su-name" class="input" value="Ananya Rao" placeholder="Your full name">
+          </div>
+          <div class="field">
+            <label for="su-email">Email</label>
+            <input type="email" id="su-email" class="input" value="ananya.rao@gmail.com" placeholder="you@gmail.com">
+          </div>
+        </div>
+        <div class="flex items-center gap-16" style="margin-top:16px;">
+          <a href="404.html" class="btn btn-green">Save Changes</a>
+        </div>
+      </div>
+
+      <!-- Panel 2: Password -->
+      <div class="panel">
+        <div class="panel-head"><h3>Change Password</h3></div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="su-pass">New Password</label>
+            <div class="input-wrap">
+              <input type="password" id="su-pass" class="input" placeholder="8+ characters with symbols">
+              <button type="button" class="toggle-eye" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-16" style="margin-top:16px;">
+          <a href="404.html" class="btn btn-green">Update Password</a>
+        </div>
+      </div>
+
+      <!-- Panel 3: Notifications -->
+      <div class="panel">
+        <div class="panel-head"><h3>Notifications</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-regular fa-envelope" style="color:var(--teal);margin-right:10px;"></i>Session reminders</span><span>Email + SMS</span></li>
+          <li><span><i class="fa-solid fa-bell" style="color:var(--gold);margin-right:10px;"></i>Weekly progress digest</span><span>Email &mdash; Sun</span></li>
+        </ul>
+      </div>
+
+      <!-- Panel 4: Preferences -->
+      <div class="panel">
+        <div class="panel-head"><h3>Preferences</h3></div>
+        <ul class="mini-list">
+          <li><span><i class="fa-solid fa-location-dot" style="color:var(--green);margin-right:10px;"></i>Timezone</span><span>IST (Chennai)</span></li>
+          <li><span><i class="fa-solid fa-globe" style="color:var(--green);margin-right:10px;"></i>Program language</span><span>English</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
