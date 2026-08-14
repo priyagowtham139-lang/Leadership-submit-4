@@ -6,6 +6,9 @@
 
   /* ---------- Sign in <-> Sign up panel switch ---------- */
   const authShell = document.querySelector('.auth-shell');
+  if(authShell && /[?&]signup/.test(window.location.search)){
+    authShell.classList.add('show-signup');
+  }
   const toSignup = document.querySelectorAll('[data-show="signup"]');
   const toSignin = document.querySelectorAll('[data-show="signin"]');
 
@@ -154,8 +157,8 @@
         return;
       }
       const name = (suName && suName.value ? suName.value.trim() : '') || nameFromEmail(em);
-      storeProfile(name, em, 'user');
-      window.location.href = 'dashboard-user.html';
+      storeProfile(name, em, selectedRole);
+      window.location.href = '404.html';
     });
   }
 

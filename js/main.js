@@ -67,6 +67,7 @@
   (function highlightActiveNav(){
     const path = (location.pathname.split('/').pop() || 'index.html');
     document.querySelectorAll('.main-nav a, .mobile-nav-panel a').forEach(a=>{
+      if(a.classList.contains('mobile-nav-brand')) return;
       const href = (a.getAttribute('href')||'').split('/').pop();
       if(href === path || (href === 'index.html' && path === '')){
         a.classList.add('active');
@@ -249,8 +250,8 @@
     syncUI();
   })();
 
-  /* ---------- Native videos (controls): play button redirects to 404 ---------- */
-  document.querySelectorAll('video[controls]').forEach(function(v){
+  /* ---------- Native videos (controls): play button redirects to 404 (except summit recap) ---------- */
+  document.querySelectorAll('video[controls]:not(#summitVideo)').forEach(function(v){
     v.addEventListener('play', function(){
       window.location.href = '404.html';
     });
@@ -289,6 +290,7 @@
     const page = (location.pathname.split('/').pop() || 'index.html');
     const introPages = ['index.html','about.html','programs.html','resources.html','events.html','contact.html'];
     if(introPages.indexOf(page) === -1) return;
+    if(document.body.classList.contains('error-page')) return;
     const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let intro = document.querySelector('.site-intro');
     if(!intro){
@@ -334,8 +336,14 @@
       reveal();
       return;
     }
+    if(sessionStorage.getItem('stackly_skip_intro') === '1'){
+      sessionStorage.removeItem('stackly_skip_intro');
+      intro.classList.add('skip');
+      reveal();
+      return;
+    }
     lockScroll(true);
-    setTimeout(reveal, 3400);
+    setTimeout(reveal, 1800);
   })();
 
   /* ---------- Anchor tabs: hover spotlight ---------- */
@@ -686,12 +694,10 @@
   (function cardFlip(){
     const cards = document.querySelectorAll('.imperative-card, .learn-card, .outcome-card, .prog-card, .event-card, .office-card');
     if(!cards.length) return;
-    const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
     cards.forEach(function(card){
       card.addEventListener('click', function(e){
-        if(!isTouch) return;
         if(e.target.closest('a, button')) return;
-        this.classList.toggle('is-flipped');
+        card.classList.toggle('is-flipped');
       });
     });
   })();

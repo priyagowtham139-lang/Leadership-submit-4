@@ -47,6 +47,9 @@ try{
 <div class="nav-scrim"></div>
 <nav class="mobile-nav-panel" aria-label="Mobile navigation">
   <button class="mobile-nav-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" class="mobile-nav-brand">
+    <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+  </a>
   <a href="index.html">Home</a>
   <a href="about.html">About</a>
   <a href="programs.html">Programs</a>
@@ -62,7 +65,7 @@ try{
 
 <!-- 1. PAGE HERO -->
 <section class="page-hero page-hero-video" id="hero">
-  <video class="hero-bg-video" id="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" disablepictureinpicture controlsList="nodownload noremoteplayback">
+  <video class="hero-bg-video" id="hero-bg-video" autoplay muted loop playsinline preload="metadata" disablepictureinpicture controlsList="nodownload noremoteplayback">
     <source src="assets/about.mp4" type="video/mp4">
   </video>
   <div class="hero-bg-shade"></div>
@@ -98,15 +101,21 @@ try{
 <section class="section mv-section" id="mission">
   <div class="container">
     <div class="grid-2" style="align-items:stretch;">
-      <div class="spotlight-card mv-mission" style="display:flex;flex-direction:column;">
-        <i class="fa-solid fa-bullseye" style="font-size:26px;color:var(--gold);margin-bottom:16px;"></i>
-        <h3>Our Mission</h3>
-        <p>To make world-class leadership coaching accessible to every manager who carries the weight of a team &mdash; not just the C-suite.</p>
+      <div class="spotlight-card mv-mission" style="display:flex;flex-direction:column;padding:0;overflow:hidden;min-height:440px;">
+        <img src="assets/mission weebp.webp" alt="Our Mission" style="width:100%;height:230px;object-fit:cover;flex-shrink:0;">
+        <div style="display:flex;flex-direction:column;flex:1;padding:24px;">
+          <i class="fa-solid fa-bullseye" style="font-size:26px;color:var(--gold);margin-bottom:16px;"></i>
+          <h3>Our Mission</h3>
+          <p>To make world-class leadership coaching accessible to every manager who carries the weight of a team &mdash; not just the C-suite.</p>
+        </div>
       </div>
-      <div class="spotlight-card mv-vision" style="display:flex;flex-direction:column;">
-        <i class="fa-solid fa-eye" style="font-size:26px;color:var(--teal);margin-bottom:16px;"></i>
-        <h3>Our Vision</h3>
-        <p>A generation of leaders who build psychologically safe, high-performing teams as a default &mdash; not an exception.</p>
+      <div class="spotlight-card mv-vision" style="display:flex;flex-direction:column;padding:0;overflow:hidden;min-height:440px;">
+        <img src="assets/vision webp.webp" alt="Our Vision" style="width:100%;height:230px;object-fit:cover;flex-shrink:0;">
+        <div style="display:flex;flex-direction:column;flex:1;padding:24px;">
+          <i class="fa-solid fa-eye" style="font-size:26px;color:var(--teal);margin-bottom:16px;"></i>
+          <h3>Our Vision</h3>
+          <p>A generation of leaders who build psychologically safe, high-performing teams as a default &mdash; not an exception.</p>
+        </div>
       </div>
     </div>
   </div>

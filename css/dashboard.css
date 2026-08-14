@@ -75,6 +75,14 @@
   border-bottom:1px solid var(--line);
 }
 .dash-topbar h1{font-size:19px;margin:0;}
+.dash-role-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 16px;border-radius:100px;
+  background:var(--green-soft);border:1px solid rgba(111,161,44,.35);
+  color:var(--green-dark);font-size:13px;font-weight:600;
+  white-space:nowrap;
+}
+.dash-sidebar > .dash-role-badge{margin:18px 20px 0;}
 .dash-content{padding:32px;}
 .dash-content section[id]{scroll-margin-top:96px;}
 

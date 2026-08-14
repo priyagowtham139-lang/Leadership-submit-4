@@ -49,6 +49,9 @@ try{
 <div class="nav-scrim"></div>
 <nav class="mobile-nav-panel" aria-label="Mobile navigation">
   <button class="mobile-nav-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html" class="mobile-nav-brand">
+    <img src="assets/logo_white.webp" alt="Stackly Leadership Academy logo">
+  </a>
   <a href="index.html">Home</a>
   <a href="about.html">About</a>
   <a href="programs.html">Programs</a>
@@ -64,7 +67,7 @@ try{
 
 <!-- 1. HERO -->
 <section class="hero" id="overview">
-  <video class="hero-bg-video" id="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1200&auto=format&fit=crop" disablepictureinpicture controlsList="nodownload noremoteplayback">
+  <video class="hero-bg-video" id="hero-bg-video" autoplay muted loop playsinline preload="metadata" disablepictureinpicture controlsList="nodownload noremoteplayback">
     <source src="assets/Inside the room-Mp4.mp4" type="video/mp4">
   </video>
   <div class="hero-bg-shade"></div>
@@ -74,8 +77,8 @@ try{
       <span class="hero-label"><i class="fa-solid fa-arrow-trend-up"></i> Stackly Ascension Programme</span>
       <h1 class="hero-title">Unleashing the boundless talent of high-potential leaders</h1>
       <div class="hero-actions">
-        <a href="#apply" class="btn btn-green">Apply now <i class="fa-solid fa-arrow-right-long"></i></a>
-        <a href="#brochure" class="btn btn-outline">Download brochure</a>
+        <a href="login.html?signup=1" class="btn btn-green">Apply now <i class="fa-solid fa-arrow-right-long"></i></a>
+        <a href="404.html" class="btn btn-outline">Download brochure</a>
         <a href="#watch" class="watch-trailer"><i class="fa-solid fa-play"></i> Watch the trailer</a>
       </div>
     </div>
@@ -302,9 +305,9 @@ try{
     <div class="learn-grid stagger">
       <div class="learn-card reveal" tabindex="0" role="button" aria-label="Immersive Learning â€” click to flip">
         <div class="flip-inner">
-          <div class="flip-face flip-front">
-            <div class="ico"><i class="fa-solid fa-lightbulb"></i></div>
-            <h3>Immersive Learning</h3>
+          <div class="flip-face flip-front learn-cover">
+            <img src="assets/Immersive_learning.webp" alt="Immersive Learning">
+            <span class="learn-cover-label"><h3>Immersive Learning</h3></span>
           </div>
           <div class="flip-face flip-back">
             <p>Explore real-world challenges through highly immersive, experiential sessions with established, inspiring leaders.</p>
@@ -313,9 +316,9 @@ try{
       </div>
       <div class="learn-card reveal" tabindex="0" role="button" aria-label="Diverse Peer Network â€” click to flip">
         <div class="flip-inner">
-          <div class="flip-face flip-front">
-            <div class="ico"><i class="fa-solid fa-people-group"></i></div>
-            <h3>Diverse Peer Network</h3>
+          <div class="flip-face flip-front learn-cover">
+            <img src="assets/Diverse peer network.webp" alt="Diverse Peer Network">
+            <span class="learn-cover-label"><h3>Diverse Peer Network</h3></span>
           </div>
           <div class="flip-face flip-back">
             <p>Join a dynamic, cross-industry community of peers and share rich insights, experiences and knowledge.</p>
@@ -324,9 +327,9 @@ try{
       </div>
       <div class="learn-card reveal" tabindex="0" role="button" aria-label="Action Coaching â€” click to flip">
         <div class="flip-inner">
-          <div class="flip-face flip-front">
-            <div class="ico"><i class="fa-solid fa-comments"></i></div>
-            <h3>Action Coaching</h3>
+          <div class="flip-face flip-front learn-cover">
+            <img src="assets/Action on coaching.webp" alt="Action Coaching">
+            <span class="learn-cover-label"><h3>Action Coaching</h3></span>
           </div>
           <div class="flip-face flip-back">
             <p>Intimate action-learning pods where you work with your cohort on your personal leadership challenges.</p>
@@ -335,9 +338,9 @@ try{
       </div>
       <div class="learn-card reveal" tabindex="0" role="button" aria-label="Unrivalled Exposure â€” click to flip">
         <div class="flip-inner">
-          <div class="flip-face flip-front">
-            <div class="ico"><i class="fa-solid fa-globe"></i></div>
-            <h3>Unrivalled Exposure</h3>
+          <div class="flip-face flip-front learn-cover">
+            <img src="assets/exposure.webp" alt="Unrivalled Exposure">
+            <span class="learn-cover-label"><h3>Unrivalled Exposure</h3></span>
           </div>
           <div class="flip-face flip-back">
             <p>Broader leadership insights at a national and global level from world-class leaders and organizations.</p>
@@ -346,9 +349,9 @@ try{
       </div>
       <div class="learn-card reveal" tabindex="0" role="button" aria-label="Expert Facilitation â€” click to flip">
         <div class="flip-inner">
-          <div class="flip-face flip-front">
-            <div class="ico"><i class="fa-solid fa-chalkboard-user"></i></div>
-            <h3>Expert Facilitation</h3>
+          <div class="flip-face flip-front learn-cover">
+            <img src="assets/Expert facilitation.webp" alt="Expert Facilitation">
+            <span class="learn-cover-label"><h3>Expert Facilitation</h3></span>
           </div>
           <div class="flip-face flip-back">
             <p>Transformative sessions guided by exceptional facilitators who inspire, challenge, and support your growth.</p>
@@ -513,7 +516,7 @@ try{
       <h2>Frequently asked questions</h2>
     </div>
     <div class="faq-list reveal">
-      <div class="faq-item open">
+      <div class="faq-item">
         <button class="faq-q">Who are these programmes designed for?<i class="fa-solid fa-plus"></i></button>
         <div class="faq-a"><p>Anyone from high-potential individual contributors to senior executives &mdash; each track is calibrated to a specific leadership stage, from Emerging Leaders to Executive Track.</p></div>
       </div>

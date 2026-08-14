@@ -21,6 +21,12 @@ try{
 
 </head>
 <body class="error-page">
+<script>
+var _intro = document.querySelector('.site-intro');
+if(_intro && _intro.parentNode) _intro.parentNode.removeChild(_intro);
+document.documentElement.style.overflow = '';
+document.body.style.overflow = '';
+</script>
 <main>
 <section class="error-wrap">
   <div class="blob" style="width:340px;height:340px;background:var(--gold);bottom:-120px;left:10%;"></div><div class="deco-ring" style="width:240px;height:240px;bottom:-60px;right:6%;"></div><div class="deco-tri" style="border-left:40px solid transparent;border-right:40px solid transparent;border-bottom:70px solid rgba(45,212,191,.14);top:14%;right:14%;"></div>
@@ -31,14 +37,18 @@ try{
     <p style="max-width:460px;margin:0 auto 34px;">The page you're looking for was moved, renamed, or never existed. Let's get you back on track.</p>
     <div class="flex gap-16" style="justify-content:center;flex-wrap:wrap;">
       <button id="goBackBtn" class="btn btn-primary"><i class="fa-solid fa-arrow-left-long"></i> Go Back</button>
-      <a href="index.html" class="btn btn-ghost"><i class="fa-solid fa-house"></i> Return Home</a>
+      <a href="index.html" id="returnHomeBtn" class="btn btn-ghost"><i class="fa-solid fa-house"></i> Return Home</a>
     </div>
   </div>
 </section>
 </main>
 <script src="js/main.js"></script>
 <script>
+function skipIntroOnLeave(){
+  sessionStorage.setItem('stackly_skip_intro','1');
+}
 document.getElementById('goBackBtn').addEventListener('click', function(){
+  skipIntroOnLeave();
   var raw = sessionStorage.getItem('stackly_last_location');
   if(raw){
     try{
@@ -56,6 +66,9 @@ document.getElementById('goBackBtn').addEventListener('click', function(){
   } else {
     window.location.href = 'index.html';
   }
+});
+document.getElementById('returnHomeBtn').addEventListener('click', function(){
+  skipIntroOnLeave();
 });
 </script>
 </body>

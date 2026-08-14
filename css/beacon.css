@@ -256,19 +256,16 @@ body:not(.home):not(.video-page) .brand-mark{
 .hamburger span:nth-child(1){top:15px;}
 .hamburger span:nth-child(2){top:22px;}
 .hamburger span:nth-child(3){top:29px;}
-.hamburger.open span:nth-child(1){top:22px;transform:rotate(45deg);}
-.hamburger.open span:nth-child(2){opacity:0;}
-.hamburger.open span:nth-child(3){top:22px;transform:rotate(-45deg);}
 
 .mobile-nav-panel{
   position:fixed;
   top:0;right:0;
   height:100dvh;
   width:min(84vw,340px);
-  background:#fff;
-  border-left:1px solid var(--line);
+  background:linear-gradient(170deg,var(--green-dark),var(--green));
+  border-left:1px solid rgba(255,255,255,.22);
   z-index:1100;
-  padding:100px 28px 40px;
+  padding:116px 28px 40px;
   transform:translateX(100%);
   transition:transform .45s var(--ease);
   overflow-y:auto;
@@ -279,26 +276,48 @@ body:not(.home):not(.video-page) .brand-mark{
   top:16px;right:16px;
   width:44px;height:44px;
   display:flex;align-items:center;justify-content:center;
-  border:1px solid var(--line);
+  border:1px solid rgba(255,255,255,.35);
+  z-index:6;
   border-radius:50%;
-  background:#fff;
-  color:var(--ink);
+  background:rgba(255,255,255,.12);
+  color:#fff;
   font-size:17px;
   cursor:pointer;
-  transition:border-color .2s ease,color .2s ease,transform .2s ease;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
 }
-.mobile-nav-close:hover{border-color:var(--green);color:var(--green-dark);transform:rotate(90deg);}
+.mobile-nav-close:hover{background:#fff;color:var(--green-dark);transform:rotate(90deg);}
+.mobile-nav-panel .mobile-nav-brand{
+  position:absolute;
+  top:14px;
+  left:10px;
+  width:min(150px,calc(100% - 80px));
+  height:40px;
+  margin:0;
+  padding:0;
+}
+.mobile-nav-brand img{
+  width:100%;height:100%;
+  object-fit:contain;
+}
 .mobile-nav-panel a{
   display:block;
   padding:15px 4px;
   font-size:18px;
   font-family:var(--font-display);
   font-weight:500;
-  color:var(--ink-soft);
-  border-bottom:1px solid var(--line);
+  color:rgba(255,255,255,.92);
 }
-.mobile-nav-panel a.active{color:var(--green);padding-left:14px;}
+.mobile-nav-panel a:hover{color:#fff;}
+.mobile-nav-panel a.active{
+  color:#fff;
+  font-weight:600;
+  background:rgba(255,255,255,.16);
+  border-radius:10px;
+  padding:15px 4px 15px 18px;
+}
 .mobile-nav-panel .mobile-actions{margin-top:28px;display:flex;flex-direction:column;gap:12px;}
+.mobile-nav-panel .mobile-actions .btn-green{background:#fff;color:var(--green-dark);}
+.mobile-nav-panel .mobile-actions .btn-green:hover{background:var(--green-soft);}
 .nav-scrim{
   position:fixed;inset:0;
   background:rgba(17,21,15,.4);
@@ -474,6 +493,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .imperative-card{
   perspective:1100px;
   height:238px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .imperative-card .flip-inner{
@@ -623,6 +643,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .learn-card{
   perspective:1100px;
   height:252px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .learn-card .flip-inner{
@@ -664,6 +685,30 @@ section[id],[id]{scroll-margin-top:160px;}
   font-size:20px;
   margin:0;
 }
+.learn-card .flip-front.learn-cover{
+  padding:0;
+  overflow:hidden;
+  justify-content:flex-end;
+}
+.learn-card .flip-front.learn-cover img{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;
+}
+.learn-card .flip-front.learn-cover::after{
+  content:'';
+  position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(17,21,15,0) 35%, rgba(17,21,15,.82));
+}
+.learn-card .flip-front.learn-cover .learn-cover-label{
+  position:relative;
+  z-index:1;
+  padding:18px;
+}
+.learn-card .flip-front.learn-cover h3{
+  color:#fff;
+  text-shadow:0 1px 12px rgba(0,0,0,.5);
+}
 
 /* ============================================================
    OUTCOMES + STATS
@@ -672,6 +717,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .outcome-card{
   perspective:1100px;
   height:210px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .outcome-card .flip-inner{
@@ -869,7 +915,8 @@ section[id],[id]{scroll-margin-top:160px;}
   font-size:12px;
   transition:transform .3s var(--ease),background .3s var(--ease),color .3s var(--ease);
 }
-.faq-item.open .faq-q i{transform:rotate(45deg);background:var(--green);color:#fff;}
+.faq-item.open .faq-q i{background:var(--green);color:#fff;}
+.faq-item.open .faq-q i::before{content:'\f00d';}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s var(--ease);color:#000;}
 .faq-a p{padding:0 4px 24px;color:#000;}
 .faq-a ul{padding:0 4px 24px;color:#000;}
@@ -1191,6 +1238,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .prog-card{
   perspective:1100px;
   height:220px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .prog-card .flip-inner{
@@ -1338,6 +1386,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .office-card{
   perspective:1100px;
   min-height:180px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .office-card .flip-inner{
@@ -1391,6 +1440,7 @@ section[id],[id]{scroll-margin-top:160px;}
 .event-card{
   perspective:1100px;
   min-height:270px;
+  touch-action:manipulation;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .event-card .flip-inner{
@@ -1542,6 +1592,31 @@ section[id],[id]{scroll-margin-top:160px;}
   background:rgba(255,255,255,.07);
   border-color:var(--green);
   box-shadow:0 20px 44px -24px rgba(0,0,0,.45);
+}
+
+/* ---------- Event agenda ---------- */
+.agenda{max-width:760px;margin:0 auto;}
+.agenda-item{
+  display:flex;
+  gap:24px;
+  padding:24px 0;
+  border-bottom:1px solid var(--line);
+}
+.agenda-item:last-child{border-bottom:none;}
+.agenda-time{
+  flex-shrink:0;
+  width:150px;
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:15px;
+  color:var(--green-dark);
+  padding-top:2px;
+}
+.agenda-body h3{font-size:17px;margin:0 0 6px;}
+.agenda-body p{margin:0;font-size:14.5px;}
+@media (max-width:560px){
+  .agenda-item{flex-direction:column;gap:8px;}
+  .agenda-time{width:auto;}
 }
 
 /* ---------- Stat box (light) ---------- */
@@ -1988,4 +2063,27 @@ input[type="password"]::-webkit-textfield-decoration-container{
   pointer-events:none;
   position:absolute;
   right:0;
+}
+
+/* ============================================================
+   FLIP CARDS ON TOUCH — hover states go "sticky" on tap, which
+   keeps a card flipped after the tap-toggle removes .is-flipped.
+   On hover: none devices we therefore neutralise the :hover flip
+   and let the JS .is-flipped toggle own the flip (both ways).
+   ============================================================ */
+@media (hover: none), (pointer: coarse){
+  .imperative-card:not(.is-flipped):hover .flip-inner,
+  .imperative-card:not(.is-flipped):focus-visible .flip-inner,
+  .learn-card:not(.is-flipped):hover .flip-inner,
+  .learn-card:not(.is-flipped):focus-visible .flip-inner,
+  .outcome-card:not(.is-flipped):hover .flip-inner,
+  .outcome-card:not(.is-flipped):focus-visible .flip-inner,
+  .prog-card:not(.is-flipped):hover .flip-inner,
+  .prog-card:not(.is-flipped):focus-visible .flip-inner,
+  .office-card:not(.is-flipped):hover .flip-inner,
+  .office-card:not(.is-flipped):focus-visible .flip-inner,
+  .event-card:not(.is-flipped):hover .flip-inner,
+  .event-card:not(.is-flipped):focus-visible .flip-inner{
+    transform:none;
+  }
 }
