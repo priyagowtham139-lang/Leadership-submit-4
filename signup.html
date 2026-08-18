@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Sign Up | Stackly Leadership Academy</title>
+<meta name="description" content="Create your Stackly Leadership Academy account to start your leadership journey.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/beacon.css">
+<script>
+try{
+  var restoreY = parseFloat(sessionStorage.getItem('stackly_restore_scroll'));
+  if(!isNaN(restoreY)){
+    document.documentElement.style.scrollBehavior = 'auto';
+    document.documentElement.scrollTop = restoreY;
+  }
+}catch(e){}
+</script>
+<style>
+.auth-page{min-height:100dvh;display:flex;align-items:center;padding:60px 0;position:relative;overflow:hidden;}
+.auth-shell{
+  width:100%;max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;
+  border-radius:var(--radius-lg);overflow:hidden;
+  border:1px solid var(--line);
+  background:#fff;
+  box-shadow:0 40px 80px -40px rgba(17,21,15,.35);
+}
+.auth-visual{
+  position:relative;padding:50px 44px;
+  background:linear-gradient(160deg,var(--green-dark),var(--ink));
+  display:flex;flex-direction:column;justify-content:space-between;
+  overflow:hidden;
+  color:#fff;
+}
+.auth-visual .quote{font-family:var(--font-display);font-size:22px;line-height:1.35;position:relative;z-index:1;color:#fff;}
+.auth-visual .who{font-size:13px;color:#c9cec3;margin-top:16px;position:relative;z-index:1;}
+.auth-panels{padding:48px 44px;position:relative;}
+.auth-switch{text-align:center;margin-top:22px;font-size:14px;color:var(--muted);}
+.auth-switch a{color:var(--green-dark);font-weight:600;}
+.auth-home{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;font-size:14px;color:var(--muted);text-decoration:none;transition:color .25s ease;}
+.auth-home:hover{color:var(--green-dark);}
+.role-tabs{display:flex;background:var(--bg-soft);border-radius:100px;padding:4px;margin-bottom:26px;border:1px solid var(--line);}
+.role-tab{flex:1;text-align:center;padding:10px 14px;border-radius:100px;font-size:13.5px;font-weight:600;color:var(--muted);background:none;border:none;transition:all .3s var(--ease);cursor:pointer;}
+.role-tab.active{background:var(--green);color:#fff;}
+.panel-signup{animation:authFade .5s var(--ease);}
+@keyframes authFade{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+@media (max-width:860px){
+  .auth-shell{grid-template-columns:1fr;}
+  .auth-visual{display:none;}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="auth-page">
+  <div class="blob" style="width:420px;height:420px;background:var(--gold);top:-120px;left:-100px;"></div><div class="blob" style="width:360px;height:360px;background:var(--teal);bottom:-140px;right:-80px;"></div><div class="deco-ring" style="width:180px;height:180px;top:20%;right:8%;"></div>
+  <div class="container">
+    <div class="auth-shell">
+      <div class="auth-visual">
+        <div>
+          <div class="pill" style="margin-bottom:24px;"><i class="fa-solid fa-mountain-sun"></i> Stackly Leadership Academy</div>
+          <svg viewBox="0 0 300 220" style="width:100%;max-width:280px;" aria-hidden="true">
+            <polyline points="20,170 80,120 130,150 190,80 260,40" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="500" stroke-dashoffset="500">
+              <animate attributeName="stroke-dashoffset" from="500" to="0" dur="1.8s" fill="freeze"/>
+            </polyline>
+            <circle cx="260" cy="40" r="7" fill="#2dd4bf"><animate attributeName="r" values="5;9;5" dur="2s" repeatCount="indefinite"/></circle>
+          </svg>
+        </div>
+        <div>
+          <p class="quote">&ldquo;Leadership isn't a title you're given. It's a practice you repeat until it becomes who you are.&rdquo;</p>
+          <p class="who">&mdash; Dr. Ananya Menon, Founder</p>
+        </div>
+      </div>
+
+      <div class="auth-panels">
+        <div class="panel-signup">
+          <h2 style="font-size:26px;">Create your account</h2>
+          <p style="margin-bottom:24px;">Start with a free leadership diagnostic.</p>
+
+          <div class="role-tabs">
+            <button type="button" class="role-tab active" data-role="user"><i class="fa-regular fa-user"></i> Client</button>
+            <button type="button" class="role-tab" data-role="admin"><i class="fa-solid fa-user-shield"></i> Admin</button>
+          </div>
+
+          <form id="signupForm">
+            <div class="field">
+              <label for="su-name">Full name</label>
+              <div class="input-wrap"><input id="su-name" type="text" required placeholder="Jordan Blake"></div>
+              <span class="field-error" id="su-name-error">Only alphabets are allowed</span>
+            </div>
+            <div class="field">
+              <label for="su-email">Email address</label>
+              <div class="input-wrap"><input id="su-email" type="email" required placeholder="you@company.com"></div>
+              <span class="field-error" id="su-email-error">Only Gmail addresses are allowed</span>
+            </div>
+            <div class="field">
+              <label for="su-pass">Password</label>
+              <div class="input-wrap">
+                <input id="su-pass" type="password" required placeholder="Create a password" class="has-eye">
+                <button type="button" class="toggle-eye"><i class="fa-solid fa-eye"></i></button>
+              </div>
+              <span class="field-error" id="su-pass-error">Password must be strong — 8+ characters with upper, lower, a number and a symbol</span>
+            </div>
+            <div class="field">
+              <label for="su-confirm">Confirm password</label>
+              <div class="input-wrap">
+                <input id="su-confirm" type="password" required placeholder="Re-enter your password" class="has-eye">
+                <button type="button" class="toggle-eye"><i class="fa-solid fa-eye"></i></button>
+              </div>
+            </div>
+            <div>
+              <label class="flex gap-10 items-center" style="color:var(--slate-400);font-size:13px;margin-bottom:6px;"><input type="checkbox" id="su-terms" style="width:auto;"> I agree to the Terms & Privacy Policy</label>
+              <span class="field-error" id="su-terms-error" style="margin:0 0 14px;">Please accept the Terms & Privacy Policy to continue</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Create Account <i class="fa-solid fa-arrow-right-long"></i></button>
+          </form>
+          <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+          <a href="index.html" class="auth-home"><i class="fa-solid fa-house"></i> Go Back Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

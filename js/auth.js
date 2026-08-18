@@ -158,6 +158,7 @@
       }
       const name = (suName && suName.value ? suName.value.trim() : '') || nameFromEmail(em);
       storeProfile(name, em, selectedRole);
+      sessionStorage.setItem('stackly_from_signup', '1');
       window.location.href = '404.html';
     });
   }

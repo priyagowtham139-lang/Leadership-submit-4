@@ -49,6 +49,11 @@ function skipIntroOnLeave(){
 }
 document.getElementById('goBackBtn').addEventListener('click', function(){
   skipIntroOnLeave();
+  if(sessionStorage.getItem('stackly_from_signup') === '1'){
+    sessionStorage.removeItem('stackly_from_signup');
+    window.location.href = 'signup.html';
+    return;
+  }
   var raw = sessionStorage.getItem('stackly_last_location');
   if(raw){
     try{
